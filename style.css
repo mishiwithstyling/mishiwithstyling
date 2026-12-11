@@ -335,7 +335,8 @@ body{
 }
 
 .project-card a,
-.project-card.coming-soon{
+.project-card .coming-soon {
+    display: inline-block;
     text-decoration: none;
     background-color: #5a152c;
     color: #FFF8EF;
@@ -346,20 +347,18 @@ body{
     border-radius: 6px;
     transition: 0.3s ease;
     max-width: 150px;
-    margin-top: 0 auto;
-    margin: auto;
+    width: fit-content;
+    margin: 0 auto;
     text-align: center;
 }
 
 .project-card a:hover,
-.coming-soon:hover{
+.project-card .coming-soon:hover {
     transform: translateY(-2px);
     color: #5a152c;
     background-color: #A44A55;
     border: 1px solid #5a152c;
     box-shadow: 0 0 5px rgba(90, 21, 44, 0.25);
-
-
 }
 
 .project-card:hover{
