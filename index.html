@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>Portfolio |Mishal Hameed - Frontend Developer </title>
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+       <link rel="stylesheet" href="style.css">
+
+    </head>
+
+    <body>
+
+        <header id="header-section">
+
+
+            <!--HEADER BUTTON-->
+
+            <div class="header-btn">
+
+              <button 
+                 type="button" 
+                 class="menu-toggle" 
+                 aria-label="Open navigation menu"
+                 aria-expanded="false"
+                 aria-controls="nav-bar">
+ 
+                  <span></span>
+                  <span></span>
+                   <span></span>
+              </button>
+
+            </div>  
+
+          <!--TOP HEADING-->
+
+          <div class="heading">
+             Mishal Hameed
+          </div>
+
+          <!--NAV-BAR LINKS-->
+
+          <div class="nav-card">
+
+             <nav id="nav-bar" aria-label="Main navigation">
+
+                 <ul>
+
+                     <li><a href="#home">Home</a></li>
+                     <li><a href="#about">About</a></li>
+                     <li><a href="#skills">Skills</a></li>
+                     <li><a href="#projects">Projects</a></li>
+                     <li><a href="#contact">Contact</a></li>
+
+                  </ul>
+
+             </nav>
+            
+            </div>
+            
+
+        </header>
+
+        <!--HERO SECTION-->
+
+        <main>
+
+            <section id="home" class="hero-section">
+
+                <div class="hero-card">
+
+                 <h1>Hello I am, <br> Mishal Hameed</h1>
+                 <h2>Aspiring Frontend Developer</h2>
+                  <p>I love exploring new ideas and learning new things. I enjoy turning my ideas into reality. I believe in continuous growth and always strive to improve myself.</p>
+
+                  <a href="#projects">View My Projects</a>
+                 
+                </div>
+                
+                <div class="hero-image">
+                    <img src="images/Burgundy Hijab Developer Workspace.png" alt="Profile Image">
+                </div>
+
+            </section>
+
+            <!--ABOUT SECTION-->
+            <section id="about" class="about-section">
+
+                <h2>About Me</h2>
+                <p>I am an aspiring <span>Frontend Developer</span> who enjoys creating clean, modern, and user-friendly websites. I have a good understanding of <span>HTML</span> and <span>CSS</span> and I am currently learning JavaScript to improve my development skills. I enjoy <span>solving problems, exploring new technologies</span>, and turning ideas into functional web experiences. My goal is to become a skilled Full-Stack Developer. I am a <span>hardworking</span> learner who is always eager to improve my skills.</p>
+
+            </section>
+
+            <!--SKILLS SECTION-->
+            <section id="skills" class="skills-section">
+
+                <h2>My Technical Skills</h2>
+
+                <div class="skills-container">
+
+                <!--SKILL 1-->
+
+                <div class="skills-card">
+                    
+                    <h3>HTML5</h3>
+                    <p>	Structure of Web Pages</p>
+
+                </div>
+
+                <!--SKILL 2-->
+
+                
+                <div class="skills-card">
+
+                  <h3>CSS3</h3>
+                  <p>Styling & Responsive Design</p>
+
+
+                </div>
+
+                <!--SKILL 3-->
+
+                <div class="skills-card">
+
+                  <h3>JavaScript</h3>
+                  <p>Interactive Web Development</p>
+
+                </div> 
+                </div>
+
+            </section>
+
+            <!--PROJECTS SECTION-->
+
+            <section id="projects" class="projects-section">
+
+                <h2>My Projects</h2>
+
+                <div class="projects-container">
+
+                <!--PROJECT 1-->
+
+                <div class="project-card">
+
+                    <h3>Clean Pro</h3>
+                    <p>	Professional Cleaning Services Website built with HTML, CSS, and JavaScript. </p>
+                    <a href="https://clean-pro-ts548.netlify.app/" >View Project</a>
+
+                </div>
+
+                <!--PROJECT 2-->
+
+                <div class="project-card">
+
+                    <h3>Luna Fashion</h3>
+                    <p> Responsive Fashion Website built with HTML and CSS.</p>
+                    <a href="https://luna-fash-ts548.netlify.app/">View Project</a>
+
+           
+                </div>   
+
+                <!--PROJECT 3-->
+
+                <div class="project-card">
+
+                    <h3>Elegant Boutique</h3>
+                    <p> Responsive Boutique Website built with HTML and CSS.</p>
+                    <a href="https://elegant-store-ts548.netlify.app/">View Project</a>
+
+
+                </div>    
+
+                <!--PROJECT 4-->
+
+                <div class="project-card">
+
+                    <h3>Savour Square Restaurant</h3>
+                    <p> Project in Progress</p>
+                    <a href="#">Comming Soon</a>
+
+                </div>  
+                
+                </div>
+
+            </section>
+
+            <!--CONTACT SECTION-->
+
+            <section id="contact" class="contact-section">
+
+                <h2>Get In Touch</h2>
+
+                <div class="contact-form">
+
+                    <form>
+
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="name" autocomplete="name" placeholder="Enter your name." required>
+                        <p id="name-error"></p>
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" autocomplete="email" placeholder="Enter your email." required>
+                        <p id="email-error"></p>
+
+
+                        <label for="message">Message:</label>
+                        <textarea  id="message" name="message" rows="5" placeholder="Enter your message" required></textarea> 
+
+                        <button type="submit">Send Message</button>   
+                        <p id="form-success"></p> 
+
+
+                    </form>
+
+                </div>   
+
+            </section>
+
+        </main>
+
+        <!--FOOTER SECTION-->
+
+        <footer id="end">
+
+            <div class="social-links">
+
+              <a href="https://www.linkedin.com/in/mishal-hameed-31590b451/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                 <i class="fa-brands fa-linkedin"></i>
+                 <p>LinkedIn</p>
+
+              </a>
+
+               <a href="YOUR_GITHUB_URL" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                 <i class="fa-brands fa-github"></i>
+                 <p>GitHub</p>
+               </a>
+
+          </div>
+
+            <div class="bottom">
+
+             <p>© 2026 Mishal Hameed Portfolio. All Rights Reserved.</p>
+
+            </div>
+
+        </footer>
+
+        <script src="task.js"></script>
+
+    </body>
+
+</html>
