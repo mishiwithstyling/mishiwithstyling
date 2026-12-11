@@ -1,34 +1,28 @@
-## Hi there 👋
+# Frontend Developer Portfolio
 
-<!--
-**mishiwithstyling/mishiwithstyling** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my personal portfolio! This website showcases my frontend development skills, projects, and contact information.
 
-# Hi, I'm a Frontend Developer in Progress! 👋
+## Live Website
+[View My Portfolio](https://mishiwithstyling.github.io/mishiwithstyling/)
 
-Welcome to my GitHub profile!
-
-I'm passionate about web development and enjoy learning new technologies and building practical projects.
-
-### 💻 Skills
-- HTML
-- CSS
-- Responsive Web Design
-
-### 🌱 Currently Learning
+## Technologies Used
+- HTML5
+- CSS3
 - JavaScript
-- Frontend Development
-- Git & GitHub
 
-### 🎯 My Goals
-- Become a skilled Full-Stack Developer.
-- Build professional and responsive websites.
-- Create real-world projects.
-- Continuously improve my coding skills.
+## Featured Projects
+- [Clean Pro](https://clean-pro-ts548.netlify.app/)
+- [Luna Fashion](https://luna-fash-ts548.netlify.app/)
+- [Elegant Boutique](https://elegant-store-ts548.netlify.app/)
 
-### 📂 Projects
-I'm working on practical web development projects. More projects coming soon!
+## Portfolio Features
+- Responsive website layout
+- Personal introduction
+- Skills showcase
+- Project portfolio
+- Contact section
+- Interactive navigation
 
-### 🤝 Connect With Me
-- GitHub: You're already here!
+## Contact
+Feel free to explore my portfolio and projects!
 
-Thanks for visiting my profile! 😊
