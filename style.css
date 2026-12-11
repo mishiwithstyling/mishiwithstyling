@@ -334,7 +334,8 @@ body{
     margin-bottom: 12px;
 }
 
-.project-card a, .coming-soon{
+.project-card a,
+.coming-soon{
     text-decoration: none;
     background-color: #5a152c;
     color: #FFF8EF;
@@ -350,7 +351,8 @@ body{
     text-align: center;
 }
 
-.project-card a,.coming-soon:hover{
+.project-card a,
+.coming-soon:hover{
     transform: translateY(-2px);
     color: #5a152c;
     background-color: #A44A55;
